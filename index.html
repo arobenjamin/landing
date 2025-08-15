@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Momento de Cambio Ha Llegado | Únete al Éxito</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#FFD700',
+                        'dark-gold': '#B8860B',
+                        'navy': '#1e3a8a',
+                        'light-blue': '#3b82f6'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .gold-gradient { background: linear-gradient(135deg, #FFD700 0%, #B8860B 100%); }
+        .pulse-animation { animation: pulse 2s infinite; }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .floating { animation: floating 3s ease-in-out infinite; }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-4 px-6 shadow-lg">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold">✨ ÉXITO TOTAL</div>
+            <div class="hidden md:flex space-x-6">
+                <span class="text-gold font-semibold">🔥 ÚLTIMOS CUPOS DISPONIBLES</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <div class="bg-gold text-navy px-4 py-2 rounded-full inline-block mb-6 font-bold text-sm">
+                        ⚡ ACCESO SOLO POR INVITACIÓN
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                        ¿Cansado de vivir 
+                        <span class="text-gold">al límite</span> 
+                        cada mes?
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 text-blue-100">
+                        Descubre el sistema que está cambiando la vida de miles de personas. 
+                        <strong class="text-gold">Este es tu momento de brillar.</strong>
+                    </p>
+                    <button onclick="scrollToForm()" class="gold-gradient text-navy px-8 py-4 rounded-full text-xl font-bold hover:shadow-2xl transform hover:scale-105 transition-all duration-300 pulse-animation">
+                        🚀 QUIERO SER PARTE AHORA
+                    </button>
+                    <p class="text-sm mt-4 text-blue-200">⏰ Solo quedan 12 cupos este mes</p>
+                </div>
+                <div class="text-center floating">
+                    <div class="bg-white rounded-3xl p-8 shadow-2xl">
+                        <div class="w-full h-64 bg-gradient-to-br from-gold to-dark-gold rounded-2xl flex items-center justify-center mb-6">
+                            <div class="text-center text-navy">
+                                <div class="text-6xl mb-4">🏆</div>
+                                <div class="text-2xl font-bold">LIBERTAD</div>
+                                <div class="text-lg">FINANCIERA</div>
+                            </div>
+                        </div>
+                        <div class="text-navy text-center">
+                            <p class="font-bold text-lg">Vive la vida que mereces</p>
+                            <p class="text-sm text-gray-600">Sin horarios • Sin jefes • Sin límites</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-6">¿Por qué miles ya eligieron este camino?</h2>
+                <p class="text-xl text-gray-600">Resultados reales que hablan por sí solos</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-2xl transition-all duration-300">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h3 class="text-2xl font-bold text-navy mb-4">Ingresos Residuales</h3>
+                    <p class="text-gray-600 mb-4">Genera dinero mientras duermes. Sistema probado que funciona 24/7.</p>
+                    <div class="text-gold font-bold text-lg">+$2,000 USD promedio mensual</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-2xl transition-all duration-300">
+                    <div class="text-5xl mb-4">🕐</div>
+                    <h3 class="text-2xl font-bold text-navy mb-4">Libertad de Tiempo</h3>
+                    <p class="text-gray-600 mb-4">Trabaja desde donde quieras, cuando quieras. Tú decides tu horario.</p>
+                    <div class="text-gold font-bold text-lg">Solo 2-3 horas diarias</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:shadow-2xl transition-all duration-300">
+                    <div class="text-5xl mb-4">🎯</div>
+                    <h3 class="text-2xl font-bold text-navy mb-4">Mentoría Personalizada</h3>
+                    <p class="text-gray-600 mb-4">Acompañamiento paso a paso hasta lograr tus primeros $1,000.</p>
+                    <div class="text-gold font-bold text-lg">Garantía de resultados</div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button onclick="scrollToForm()" class="bg-navy text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-blue-800 transform hover:scale-105 transition-all duration-300">
+                    ✨ ÚNETE AHORA - ES GRATIS
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-navy mb-6">Historias de éxito reales</h2>
+                <p class="text-xl text-gray-600">Personas como tú que ya cambiaron su vida</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center text-2xl font-bold text-navy mr-4">
+                            MC
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy">María Carmen</h4>
+                            <p class="text-sm text-gray-600">Madre soltera, México</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"En 6 meses pasé de ganar $8,000 pesos a generar $35,000 mensuales. Ahora puedo darle a mis hijos todo lo que necesitan."</p>
+                    <div class="text-gold font-bold">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center text-2xl font-bold text-navy mr-4">
+                            JR
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy">Jorge Ramírez</h4>
+                            <p class="text-sm text-gray-600">Ex-empleado, Colombia</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Dejé mi trabajo de oficina y ahora genero 3 veces más dinero trabajando desde casa. La mejor decisión de mi vida."</p>
+                    <div class="text-gold font-bold">⭐⭐⭐⭐⭐</div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center text-2xl font-bold text-navy mr-4">
+                            AS
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-navy">Ana Sofía</h4>
+                            <p class="text-sm text-gray-600">Estudiante, España</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Mientras estudio, genero €1,500 mensuales. Pago mis estudios y ayudo a mi familia. ¡Increíble!"</p>
+                    <div class="text-gold font-bold">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="registro" class="gradient-bg py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-2xl">
+                <div class="text-center mb-8">
+                    <div class="bg-gold text-navy px-6 py-3 rounded-full inline-block mb-6 font-bold">
+                        🔥 OFERTA LIMITADA - SOLO HOY
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">
+                        Reserva tu cupo GRATIS
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-6">
+                        Accede a la presentación exclusiva que está cambiando vidas
+                    </p>
+                    <div class="bg-red-100 border border-red-300 rounded-lg p-4 mb-6">
+                        <p class="text-red-700 font-bold">⏰ Solo quedan <span id="countdown">12</span> cupos disponibles</p>
+                    </div>
+                </div>
+                
+                <form id="registrationForm" class="max-w-md mx-auto">
+                    <div class="mb-6">
+                        <label class="block text-navy font-bold mb-2">Nombre completo *</label>
+                        <input type="text" id="nombre" required class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-gold focus:outline-none text-lg">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-navy font-bold mb-2">Email *</label>
+                        <input type="email" id="email" required class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-gold focus:outline-none text-lg">
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="block text-navy font-bold mb-2">WhatsApp (con código de país) *</label>
+                        <input type="tel" id="whatsapp" required placeholder="+52 55 1234 5678" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-gold focus:outline-none text-lg">
+                    </div>
+                    
+                    <button type="submit" class="w-full gold-gradient text-navy px-8 py-4 rounded-full text-xl font-bold hover:shadow-2xl transform hover:scale-105 transition-all duration-300 pulse-animation">
+                        🚀 RESERVAR MI CUPO GRATIS
+                    </button>
+                    
+                    <p class="text-sm text-gray-600 text-center mt-4">
+                        ✅ Sin costo • ✅ Sin compromiso • ✅ Acceso inmediato
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgency Section -->
+    <section class="py-16 px-6 bg-red-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-red-700 mb-6">⚠️ No dejes pasar esta oportunidad</h2>
+            <p class="text-xl text-gray-700 mb-8">
+                Cada día que esperas, es un día menos para construir tu libertad financiera. 
+                <strong>Las oportunidades no esperan.</strong>
+            </p>
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-3xl mb-2">⏰</div>
+                    <p class="font-bold text-navy">Tiempo limitado</p>
+                    <p class="text-sm text-gray-600">Esta oferta vence pronto</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-3xl mb-2">👥</div>
+                    <p class="font-bold text-navy">Cupos limitados</p>
+                    <p class="text-sm text-gray-600">Solo 50 personas por mes</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <div class="text-3xl mb-2">🎯</div>
+                    <p class="font-bold text-navy">Resultados garantizados</p>
+                    <p class="text-sm text-gray-600">O te devolvemos tu tiempo</p>
+                </div>
+            </div>
+            <button onclick="scrollToForm()" class="bg-red-600 text-white px-8 py-4 rounded-full text-xl font-bold hover:bg-red-700 transform hover:scale-105 transition-all duration-300">
+                🔥 NO QUIERO PERDER ESTA OPORTUNIDAD
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-gold">✨ ÉXITO TOTAL</h3>
+                    <p class="text-blue-200">Transformando vidas a través del emprendimiento digital.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contacto</h4>
+                    <p class="text-blue-200 mb-2">📧 info@exitototal.com</p>
+                    <p class="text-blue-200 mb-2">📱 +1 (555) 123-4567</p>
+                    <p class="text-blue-200">🌍 Disponible mundialmente</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Síguenos</h4>
+                    <div class="space-y-2">
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">📘 Facebook</a><br>
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">📸 Instagram</a><br>
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">🐦 Twitter</a><br>
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">💼 LinkedIn</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <div class="space-y-2">
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">Términos y Condiciones</a><br>
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">Política de Privacidad</a><br>
+                        <a href="#" class="text-blue-200 hover:text-gold transition-colors">Aviso Legal</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-8 pt-8 text-center">
+                <p class="text-blue-200">
+                    © 2024 Éxito Total. Todos los derechos reservados. 
+                    <strong class="text-gold">Tu privacidad es importante para nosotros.</strong>
+                </p>
+                <p class="text-sm text-blue-300 mt-2">
+                    Los resultados pueden variar según el esfuerzo individual. No garantizamos ingresos específicos.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Countdown animation
+        let cupos = 12;
+        const countdownElement = document.getElementById('countdown');
+        
+        setInterval(() => {
+            if (cupos > 3) {
+                cupos--;
+                countdownElement.textContent = cupos;
+            }
+        }, 30000); // Reduce cada 30 segundos
+
+        // Smooth scroll to form
+        function scrollToForm() {
+            document.getElementById('registro').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Form submission
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value;
+            const email = document.getElementById('email').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            
+            if (nombre && email && whatsapp) {
+                // Simulate form submission
+                alert(`¡Felicidades ${nombre}! 🎉\n\nTu cupo ha sido reservado exitosamente.\n\nRecibirás un WhatsApp en los próximos 5 minutos con los detalles de tu presentación exclusiva.\n\n¡Prepárate para cambiar tu vida!`);
+                
+                // Reset form
+                this.reset();
+                
+                // Update countdown
+                cupos = Math.max(1, cupos - 1);
+                countdownElement.textContent = cupos;
+            }
+        });
+
+        // Add floating animation to testimonials on scroll
+        window.addEventListener('scroll', function() {
+            const testimonials = document.querySelectorAll('.bg-gradient-to-br');
+            testimonials.forEach((testimonial, index) => {
+                const rect = testimonial.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    testimonial.style.transform = `translateY(${Math.sin(Date.now() * 0.001 + index) * 5}px)`;
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96f8351ba32ab448',t:'MTc1NTI1NTgyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
